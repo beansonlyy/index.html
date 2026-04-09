@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Snoopy Surprise 🐾</title>
+
+<style>
+body {
+    font-family: Arial;
+    background: linear-gradient(135deg, #AC94F4);
+    text-align: center;
+    padding: 60px;
+}
+
+.card {
+    background: white;
+    border-radius: 20px;
+    padding: 40px;
+    max-width: 400px;
+    margin: auto;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+img {
+    width: 140px;
+    animation: float 2s infinite;
+}
+
+@keyframes float {
+    50% { transform: translateY(-15px); }
+}
+
+h1 {
+    color: #371F76;
+}
+
+button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    font-size: 16px;
+    border: none;
+    border-radius: 12px;
+    background: #AC94F4;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #e63950;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <img src="snoopy.jpg">
+
+    <h1>Happy Birthday Aprilyn</h1>
+    <p>Smile before u open my message for u </p>
+
+    <button onclick="goToMessage()">View Message </button>
+</div>
+
+<script>
+function goToMessage() {
+    window.location.href = "birthday.html";
+}
+</script>
+
+</body>
+</html>
